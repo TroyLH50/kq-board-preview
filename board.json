@@ -1,0 +1,497 @@
+{
+ "generated": "2026-12-03 08:55",
+ "generatedLabel": "Thu Dec 3, 8:55 AM (Toronto)",
+ "season": "2026-11-16",
+ "boards": [
+  {
+   "id": "kq",
+   "title": "Knowledge Quest",
+   "icon": "🧠",
+   "blurb": "Head-to-head trivia",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Matt",
+     "points": 17.2,
+     "month": 9.59,
+     "sub": "2 games · 1 win · 90% right"
+    },
+    {
+     "rank": 2,
+     "name": "Dhruvin",
+     "points": 13.32,
+     "month": 7.64,
+     "sub": "2 games · 1 win · 70% right"
+    },
+    {
+     "rank": 3,
+     "name": "Hinder",
+     "points": 9.71,
+     "month": 0,
+     "sub": "1 game · 1 win · 100% right"
+    },
+    {
+     "rank": 4,
+     "name": "Maharshi",
+     "points": 9.63,
+     "month": 0,
+     "sub": "1 game · 1 win · 100% right"
+    },
+    {
+     "rank": 5,
+     "name": "Rohan",
+     "points": 9.48,
+     "month": 0,
+     "sub": "1 game · 1 win · 100% right"
+    },
+    {
+     "rank": 6,
+     "name": "Michael",
+     "points": 9.39,
+     "month": 9.39,
+     "sub": "1 game · 0 wins · 100% right"
+    },
+    {
+     "rank": 7,
+     "name": "Seung",
+     "points": 7.68,
+     "month": 0,
+     "sub": "1 game · 1 win · 80% right"
+    },
+    {
+     "rank": 8,
+     "name": "Mahdi",
+     "points": 7.64,
+     "month": 0,
+     "sub": "1 game · 0 wins · 80% right"
+    },
+    {
+     "rank": 9,
+     "name": "Trent",
+     "points": 5.77,
+     "month": 0,
+     "sub": "1 game · 0 wins · 60% right"
+    },
+    {
+     "rank": 10,
+     "name": "Harry",
+     "points": 3.81,
+     "month": 3.81,
+     "sub": "1 game · 0 wins · 40% right"
+    }
+   ]
+  },
+  {
+   "id": "vipovi",
+   "title": "VIPOVI",
+   "icon": "🎯",
+   "blurb": "Team game",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Matt",
+     "points": 13.33,
+     "month": 0,
+     "sub": "2 games · 37 game pts total"
+    },
+    {
+     "rank": 2,
+     "name": "Maharshi",
+     "points": 12.33,
+     "month": 0,
+     "sub": "2 games · 34 game pts total"
+    },
+    {
+     "rank": 3,
+     "name": "Mahdi",
+     "points": 12.07,
+     "month": 0,
+     "sub": "2 games · 34 game pts total"
+    },
+    {
+     "rank": 4,
+     "name": "Kirsten",
+     "points": 11.47,
+     "month": 0,
+     "sub": "2 games · 33 game pts total"
+    },
+    {
+     "rank": 5,
+     "name": "Dhruvin",
+     "points": 10.93,
+     "month": 0,
+     "sub": "2 games · 30 game pts total"
+    },
+    {
+     "rank": 6,
+     "name": "Rohan",
+     "points": 10.33,
+     "month": 0,
+     "sub": "2 games · 28 game pts total"
+    },
+    {
+     "rank": 7,
+     "name": "Trent",
+     "points": 8.33,
+     "month": 0,
+     "sub": "2 games · 24 game pts total"
+    },
+    {
+     "rank": 8,
+     "name": "Navpreet",
+     "points": 8.0,
+     "month": 0,
+     "sub": "2 games · 23 game pts total"
+    },
+    {
+     "rank": 8,
+     "name": "Seung",
+     "points": 8.0,
+     "month": 0,
+     "sub": "2 games · 22 game pts total"
+    },
+    {
+     "rank": 10,
+     "name": "Harry",
+     "points": 7.67,
+     "month": 0,
+     "sub": "2 games · 21 game pts total"
+    },
+    {
+     "rank": 11,
+     "name": "Michael",
+     "points": 7.33,
+     "month": 0,
+     "sub": "1 game · 22 game pts total"
+    },
+    {
+     "rank": 12,
+     "name": "Hinder",
+     "points": 5.33,
+     "month": 0,
+     "sub": "2 games · 15 game pts total"
+    },
+    {
+     "rank": 13,
+     "name": "Prince",
+     "points": 5.0,
+     "month": 0,
+     "sub": "1 game · 15 game pts total"
+    },
+    {
+     "rank": 14,
+     "name": "Mayur",
+     "points": 2.4,
+     "month": 0,
+     "sub": "1 game · 6 game pts total"
+    }
+   ]
+  },
+  {
+   "id": "braid",
+   "title": "The Braid",
+   "icon": "🪢",
+   "blurb": "Lunch-and-learn talks",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Navpreet",
+     "points": 10.0,
+     "month": 10.0,
+     "sub": "1 talk · avg 5.0 of 5"
+    },
+    {
+     "rank": 2,
+     "name": "Hinder",
+     "points": 8.0,
+     "month": 8.0,
+     "sub": "1 talk · avg 4.0 of 5"
+    },
+    {
+     "rank": 2,
+     "name": "Seung",
+     "points": 8.0,
+     "month": 8.0,
+     "sub": "1 talk · avg 4.0 of 5"
+    },
+    {
+     "rank": 2,
+     "name": "Michael",
+     "points": 8.0,
+     "month": 0,
+     "sub": "1 talk · avg 4.0 of 5"
+    },
+    {
+     "rank": 5,
+     "name": "Mayur",
+     "points": 4.0,
+     "month": 0,
+     "sub": "1 talk · avg 2.0 of 5"
+    },
+    {
+     "rank": 6,
+     "name": "Trent",
+     "points": 2.0,
+     "month": 0,
+     "sub": "1 talk · avg 1.0 of 5"
+    }
+   ]
+  },
+  {
+   "id": "reel",
+   "title": "Improvement Reel",
+   "icon": "💡",
+   "blurb": "Shop improvements",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Kirsten",
+     "points": 7.96,
+     "month": 0.0,
+     "sub": "5 entries this season"
+    },
+    {
+     "rank": 2,
+     "name": "Seung",
+     "points": 3.14,
+     "month": 0.0,
+     "sub": "1 entry this season"
+    },
+    {
+     "rank": 3,
+     "name": "Mahdi",
+     "points": 2.47,
+     "month": 0.0,
+     "sub": "2 entries this season"
+    },
+    {
+     "rank": 4,
+     "name": "Harry",
+     "points": 1.07,
+     "month": 0.0,
+     "sub": "3 entries this season"
+    },
+    {
+     "rank": 4,
+     "name": "Hinder",
+     "points": 1.07,
+     "month": 0.0,
+     "sub": "3 entries this season"
+    },
+    {
+     "rank": 6,
+     "name": "Maharshi",
+     "points": 0.26,
+     "month": 0.0,
+     "sub": "1 entry this season"
+    },
+    {
+     "rank": 6,
+     "name": "Mayur",
+     "points": 0.26,
+     "month": 0.0,
+     "sub": "1 entry this season"
+    },
+    {
+     "rank": 8,
+     "name": "Navpreet",
+     "points": 0.13,
+     "month": 0.0,
+     "sub": "1 entry this season"
+    },
+    {
+     "rank": 8,
+     "name": "Prince",
+     "points": 0.13,
+     "month": 0.0,
+     "sub": "1 entry this season"
+    }
+   ]
+  }
+ ],
+ "combined": {
+  "id": "combined",
+  "title": "Combined Leaderboard",
+  "icon": "🏆",
+  "blurb": "December 2026",
+  "month": "December 2026",
+  "rows": [
+   {
+    "rank": 1,
+    "name": "Navpreet",
+    "points": 10.0,
+    "alltime": 18.1,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 10.0,
+    "reel": 0.0,
+    "played": 1
+   },
+   {
+    "rank": 2,
+    "name": "Matt",
+    "points": 9.59,
+    "alltime": 30.5,
+    "vipovi": 0,
+    "kq": 9.6,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 1
+   },
+   {
+    "rank": 3,
+    "name": "Michael",
+    "points": 9.39,
+    "alltime": 24.7,
+    "vipovi": 0,
+    "kq": 9.4,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 1
+   },
+   {
+    "rank": 4,
+    "name": "Hinder",
+    "points": 8.0,
+    "alltime": 24.1,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 8.0,
+    "reel": 0.0,
+    "played": 1
+   },
+   {
+    "rank": 4,
+    "name": "Seung",
+    "points": 8.0,
+    "alltime": 26.8,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 8.0,
+    "reel": 0.0,
+    "played": 1
+   },
+   {
+    "rank": 6,
+    "name": "Dhruvin",
+    "points": 7.64,
+    "alltime": 24.3,
+    "vipovi": 0,
+    "kq": 7.6,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 1
+   },
+   {
+    "rank": 7,
+    "name": "Harry",
+    "points": 3.81,
+    "alltime": 12.5,
+    "vipovi": 0,
+    "kq": 3.8,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 1
+   },
+   {
+    "rank": 8,
+    "name": "Kirsten",
+    "points": 0.0,
+    "alltime": 19.4,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Maharshi",
+    "points": 0.0,
+    "alltime": 22.2,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Mahdi",
+    "points": 0.0,
+    "alltime": 22.2,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Mayur",
+    "points": 0.0,
+    "alltime": 6.7,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Patrick",
+    "points": 0.0,
+    "alltime": 0.0,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Preet",
+    "points": 0.0,
+    "alltime": 0.0,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Prince",
+    "points": 0.0,
+    "alltime": 5.1,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Rohan",
+    "points": 0.0,
+    "alltime": 19.8,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   },
+   {
+    "rank": 8,
+    "name": "Trent",
+    "points": 0.0,
+    "alltime": 16.1,
+    "vipovi": 0,
+    "kq": 0,
+    "braid": 0,
+    "reel": 0.0,
+    "played": 0
+   }
+  ]
+ }
+}
